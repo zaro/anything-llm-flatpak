@@ -2,11 +2,11 @@
   {
     "type": "file",
     "url": "https://cdn.anythingllm.com/latest/AnythingLLMDesktop.AppImage",
-    "sha256": "cb1b8ae08bd4e639835d10d92cc84df59348e3bdde13a51e8c3063cb7a5b4a36"
+    "sha256": "ef166570c0dff34c360629987df1d774a44606f6b1e33548bf2a084c858d8137"
   },
   {
     "type": "file",
     "path": "com.useanything.AnythingLLMDesktop.metainfo.xml",
-    "sha256": "86c59fd82233d1d6beae7b3ba71f3c6ac2b5c3d7bedddfd2407e382fcbe476b9"
+    "sha256": "6b04de514d4bbf69a85b2276645128944bf589589b2925223bd3461f9a067ebc"
   }
 ]
